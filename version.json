@@ -16,11 +16,12 @@
   },
   "DXF_COMPARE": {
     "name": "SK_DEETAS DXF COMPARE",
-    "version": "24.30",
-    "url": "https://github.com/thachngoctuyen/SK_DEETAS_UPDATE/releases/download/DXF_COMPARE_V24_30/SK_DEETAS_DXF_COMPARE_V24_30_EXE.zip",
+    "version": "24.58",
+    "url": "https://github.com/thachngoctuyen/SK_DEETAS_UPDATE/releases/download/DXF_COMPARE_V24_58/SK_DEETAS_DXF_COMPARE_V24_58_EXE.zip",
     "exe": "SK_DEETAS_DXF_COMPARE.exe",
-    "note": "SK_DEETAS DXF COMPARE V24.30\n\n- Improve stability\n- Fix bugs\n- Update package",
-    "sha256": "c38facc173304daea3d674e7458c479dd6df5387c656954279f876fc15cfcf96",
+    "exe_name": "SK_DEETAS_DXF_COMPARE.exe",
+    "note": "SK_DEETAS DXF COMPARE V24.58\n\n- Improve stability\n- Fix bugs\n- Update package",
+    "sha256": "1862ef3d36f4b83ee028fceef9e0a019ed82e6843e639da6c012b2ce9506ee10",
     "restart": true,
     "preserve": [
       "License.dat",
