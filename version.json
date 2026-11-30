@@ -21,7 +21,7 @@
     "exe": "SK_DEETAS_DXF_COMPARE.exe",
     "exe_name": "SK_DEETAS_DXF_COMPARE.exe",
     "note": "SK_DEETAS DXF COMPARE V24.58\n\n- Improve stability\n- Fix bugs\n- Update package",
-    "sha256": "1862ef3d36f4b83ee028fceef9e0a019ed82e6843e639da6c012b2ce9506ee10",
+    "sha256": "1d408dee153655fb95905ad11c01d85cab6e2f93c3bfbb4be96be6f90bbcbd4d",
     "restart": true,
     "preserve": [
       "License.dat",
